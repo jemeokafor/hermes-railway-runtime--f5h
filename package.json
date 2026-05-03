@@ -1,0 +1,20 @@
+{
+  "name": "hermes-railway-runtime",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node src/hermes-server.js",
+    "start": "node src/hermes-server.js",
+    "lint": "node -c src/hermes-server.js",
+    "test": "node --test",
+    "smoke": "node scripts/smoke.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "http-proxy": "^1.18.1",
+    "tar": "^7.5.4"
+  }
+}

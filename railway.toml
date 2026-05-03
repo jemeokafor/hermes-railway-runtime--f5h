@@ -1,0 +1,15 @@
+[build]
+builder = "DOCKERFILE"
+
+[deploy]
+healthcheckPath = "/healthz"
+healthcheckTimeout = 1800
+restartPolicyType = "ON_FAILURE"
+
+# Require a persistent volume mounted at /data (Railway).
+requiredMountPath = "/data"
+
+[variables]
+# NOTE: Railway injects PORT automatically.
+# Do not set PORT here; Railway templates may not apply it reliably and hardcoding
+# can cause domain routing mismatches.

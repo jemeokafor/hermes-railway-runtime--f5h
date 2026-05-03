@@ -1,0 +1,16 @@
+# Node
+node_modules
+npm-debug.log*
+
+# Local env
+.env
+
+# Build artifacts
+/dist
+__pycache__/
+
+# Backup exports
+*.tar.gz
+
+# OS
+.DS_Store
